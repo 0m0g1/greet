@@ -1,3 +1,3 @@
 function answer() => int {
-    return 44;
+    return 99;
 }
